@@ -1,0 +1,4 @@
+  AllCops:
+    NewCops: enable
+    TargetRubyVersion: 3.4.2
+    SuggestExtensions: false
